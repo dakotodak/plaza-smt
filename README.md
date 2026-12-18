@@ -43,3 +43,4 @@ Sube el `index.html` nuevo con **Add file → Upload files** (reemplaza al anter
 - En tabletas y celulares el juego arranca en calidad **Normal**; se puede cambiar en el menú.
 - El progreso de las misiones y los puntajes de Tejo se guardan en cada dispositivo. En el menú está **Reiniciar misiones** para eventos con varias personas.
 - No necesita ningún otro archivo ni servidor: todo está dentro de `index.html`.
+ 
